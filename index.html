@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shubham Jaiswal — Data Engineer and ETL Developer portfolio.">
+  <title>Shubham Jaiswal | Data Engineer</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#58657a; --line:#dce3ed; --accent:#2457c5; --surface:#f5f7fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--surface); color:var(--ink); font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { width:min(980px,calc(100% - 36px)); margin:0 auto; padding:64px 0; }
+    .hero,.panel { background:#fff; border:1px solid var(--line); border-radius:18px; padding:clamp(24px,5vw,48px); }
+    .eyebrow { color:var(--accent); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:.78rem; }
+    h1 { font-size:clamp(2.3rem,7vw,4.3rem); line-height:1.08; margin:.5rem 0 1rem; letter-spacing:-.04em; }
+    h2 { font-size:1.35rem; margin:0 0 16px; }
+    p { color:var(--muted); }
+    .lead { font-size:1.12rem; max-width:720px; }
+    .links { display:flex; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    a { color:var(--accent); text-decoration:none; font-weight:650; }
+    a:hover { text-decoration:underline; }
+    .button { display:inline-block; border:1px solid var(--accent); border-radius:999px; padding:9px 16px; }
+    .button.primary { background:var(--accent); color:white; }
+    section { margin-top:22px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+    .project { border:1px solid var(--line); border-radius:14px; padding:18px; background:#fff; }
+    .project h3 { font-size:1rem; margin:0 0 8px; }
+    .project p { margin:0 0 12px; font-size:.94rem; }
+    .tags { color:var(--muted); font-size:.82rem; }
+    footer { color:var(--muted); text-align:center; padding:28px 0 0; font-size:.88rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <div class="eyebrow">Data Engineering Portfolio</div>
+      <h1>Shubham Jaiswal</h1>
+      <p class="lead"><strong>Data Engineer · ETL Developer</strong><br>
+        Building dependable data pipelines, data warehouses, and analytics solutions with SQL, Python, Informatica PowerCenter, Airflow, and dbt.</p>
+      <div class="links">
+        <a class="button primary" href="https://github.com/shubham05jaiswal-coder">GitHub profile</a>
+        <a class="button" href="https://www.linkedin.com/in/shubham-jaiswal-6357a8204">LinkedIn</a>
+        <a class="button" href="mailto:shubham05.jaiswal@gmail.com">Email</a>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>About</h2>
+      <p>I work on ETL/ELT development, data integration, relational databases, data quality, dimensional modeling, and business intelligence. My portfolio focuses on practical projects with clear setup instructions and reproducible workflows.</p>
+    </section>
+
+    <section>
+      <h2>Selected projects</h2>
+      <div class="grid">
+        <article class="project">
+          <h3><a href="https://github.com/shubham05jaiswal-coder/modern-data-warehouse-airflow-dbt">Modern Data Warehouse — Airflow + dbt</a></h3>
+          <p>End-to-end warehouse workflow with Python ingestion, PostgreSQL, Airflow orchestration, dbt models, Docker, and automated checks.</p>
+          <div class="tags">Python · PostgreSQL · Airflow · dbt · Docker</div>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/shubham05jaiswal-coder/informatica-retail-data-warehouse">Informatica Retail Data Warehouse</a></h3>
+          <p>Retail data-warehouse project demonstrating Informatica PowerCenter-oriented ETL concepts and supporting SQL assets.</p>
+          <div class="tags">Informatica PowerCenter · ETL · SQL</div>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/shubham05jaiswal-coder/realtime-commerce-streaming-pipeline">Real-Time Commerce Streaming Pipeline</a></h3>
+          <p>Event-driven commerce pipeline with event-schema validation, Python services, and database integration.</p>
+          <div class="tags">Python · Kafka · SQLAlchemy · pytest</div>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/shubham05jaiswal-coder/Personal-RAG-Knowledge-Assistant">Personal RAG Knowledge Assistant</a></h3>
+          <p>Document-oriented retrieval-augmented generation assistant for searching personal knowledge sources.</p>
+          <div class="tags">Python · RAG · LLM applications</div>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/shubham05jaiswal-coder/Automated-Financial-Health-Dashboard">Automated Financial Health Dashboard</a></h3>
+          <p>Python and PostgreSQL data preparation with reporting views and Power BI measures.</p>
+          <div class="tags">Python · SQL · PostgreSQL · Power BI</div>
+        </article>
+        <article class="project">
+          <h3><a href="https://github.com/shubham05jaiswal-coder/Customer-Segmentation-Churn-Analysis">Customer Segmentation &amp; Churn Analysis</a></h3>
+          <p>Customer analytics using RFM features, segmentation, churn-risk analysis, SQL, and Power BI.</p>
+          <div class="tags">Python · SQL · Analytics · Power BI</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Core skills</h2>
+      <p><strong>ETL &amp; orchestration:</strong> Informatica PowerCenter, Apache Airflow, dbt</p>
+      <p><strong>Languages &amp; databases:</strong> SQL, Python, PostgreSQL, Oracle, MySQL, Teradata SQL / BTEQ</p>
+      <p><strong>Analytics &amp; engineering:</strong> Power BI, DAX, Pandas, Docker, Git, data quality, dimensional modeling</p>
+    </section>
+    <footer>© <span id="year">2026</span> Shubham Jaiswal · Built with HTML and CSS</footer>
+  </main>
+</body>
+</html>
