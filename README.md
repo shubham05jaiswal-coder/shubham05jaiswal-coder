@@ -1,29 +1,32 @@
 # Hi, I'm Shubham Jaiswal 👋
 
-**Data Engineer | ETL Developer | SQL & BI | Python**
+**Data Engineer | ETL Developer | Informatica PowerCenter | Teradata SQL | Python | Airflow | dbt**
 
-I build practical data solutions—from reliable ETL pipelines and analytics-ready data models to dashboards that help teams understand business performance.
+I build dependable data pipelines and analytics solutions, with a focus on ETL development, data warehousing, data quality, and turning operational data into useful business insights.
 
-- 🔭 **Focus:** Data engineering, ETL development, data quality, SQL optimization, and analytics
-- 🧰 **Tools:** Python, SQL, PostgreSQL, Informatica PowerCenter, Power BI, DAX, Pandas, Git
-- 📚 **Portfolio:** End-to-end data pipelines, customer analytics, finance dashboards, and exploratory analysis
-- 📍 India · Open to relevant Data Engineer, ETL Developer, and SQL Developer opportunities
+- 🔭 **Focus:** ETL/ELT, data integration, data warehousing, SQL development, data quality, and analytics
+- 🧰 **Core tools:** SQL, Python, Informatica PowerCenter, PostgreSQL, Airflow, dbt, Power BI, Pandas, Git, Docker
+- 🗄️ **Databases:** PostgreSQL, Oracle, MySQL; Teradata SQL and BTEQ
+- 📍 **Based in:** India · Open to Data Engineer, ETL Developer, and SQL Developer opportunities
 
 ## Featured projects
 
 | Project | What it demonstrates |
 |---|---|
-| [Modern Data Warehouse — Airflow + dbt](https://github.com/shubham05jaiswal-coder/modern-data-warehouse-airflow-dbt) | Python CSV ingestion and validation, PostgreSQL, Airflow orchestration, dbt staging and marts, Docker, pytest, and data-quality tests |
+| [Modern Data Warehouse — Airflow + dbt](https://github.com/shubham05jaiswal-coder/modern-data-warehouse-airflow-dbt) | Python ingestion and validation, PostgreSQL, Airflow orchestration, dbt models, Docker, pytest, and data-quality checks |
+| [Informatica Retail Data Warehouse](https://github.com/shubham05jaiswal-coder/informatica-retail-data-warehouse) | Informatica PowerCenter-focused ETL and retail data-warehouse concepts |
+| [Real-Time Commerce Streaming Pipeline](https://github.com/shubham05jaiswal-coder/realtime-commerce-streaming-pipeline) | Event-driven data processing, schema validation, and pipeline testing |
+| [Personal RAG Knowledge Assistant](https://github.com/shubham05jaiswal-coder/Personal-RAG-Knowledge-Assistant) | Retrieval-augmented generation and knowledge access across personal documents |
 | [Automated Financial Health Dashboard](https://github.com/shubham05jaiswal-coder/Automated-Financial-Health-Dashboard) | Python ETL, PostgreSQL, data validation, reporting views, and Power BI measures |
-| [Customer Segmentation & Churn Analysis](https://github.com/shubham05jaiswal-coder/Customer-Segmentation-Churn-Analysis) | RFM features, K-Means segmentation, churn-risk baseline, SQL, and Power BI |
-| [Bank Loan Case Study](https://github.com/shubham05jaiswal-coder/BankLoanCaseStudy) | Exploratory analysis, missing-value handling, outlier review, and lending-risk questions |
-| [IMDb Movie Analysis](https://github.com/shubham05jaiswal-coder/IMDB_MOVIE_Analysis) | Exploratory analysis of ratings, genres, duration, language, directors, and budgets |
+| [Customer Segmentation & Churn Analysis](https://github.com/shubham05jaiswal-coder/Customer-Segmentation-Churn-Analysis) | RFM features, customer segmentation, churn-risk analysis, SQL, and Power BI |
 
 ## Tech stack
 
-**Data engineering:** ETL/ELT · Data Warehousing · Dimensional Modeling · Data Quality · SCD concepts  
+**Data engineering:** ETL/ELT · Data Warehousing · Dimensional Modeling · Data Quality · Pipeline Testing  
 **Languages:** SQL · Python  
-**Platforms & tools:** PostgreSQL · Oracle · MySQL · Informatica PowerCenter · Power BI · DAX · Pandas · Git
+**ETL & orchestration:** Informatica PowerCenter · Apache Airflow · dbt  
+**Databases:** PostgreSQL · Oracle · MySQL · Teradata SQL · BTEQ  
+**Analytics & tools:** Power BI · DAX · Pandas · Docker · Git
 
 ## Let's connect
 
@@ -32,4 +35,4 @@ I build practical data solutions—from reliable ETL pipelines and analytics-rea
 
 ---
 
-*I aim to make projects reproducible and interview-ready with clear architecture, sample data, setup steps, and honest reporting of results.*
+*I aim to make projects reproducible and interview-ready with clear architecture, setup instructions, tests, and transparent descriptions of what each project demonstrates.*
