@@ -1,5 +1,8 @@
 name: Deploy portfolio website
 
+# Keep exactly one upload-pages-artifact step per workflow run.
+# If deployment fails after an artifact is uploaded, push a new commit instead of rerunning the same run.
+
 on:
   push:
     branches: [main]
