@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "index.html"
+      - "resume.pdf"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
